@@ -58,12 +58,56 @@ I like making algorithm decisions visible. What makes a spam filter flag an emai
 **Data and ML** · pandas, NumPy, scikit-learn, Jupyter  
 **Applications** · Tkinter, Streamlit, SQLite, Ollama
 
-<details>
-<summary>GitHub contribution activity</summary>
+<!-- GitHub Statistics -->
 
-[![Himanshu's recent GitHub activity](https://github-readme-activity-graph.vercel.app/graph?username=Himanshu2296&bg_color=0d1117&color=9bdfff&line=00d9ff&point=a855f7&hide_border=true)](https://github.com/Himanshu2296)
+<h2 align="center">📊 GitHub Statistics</h2>
 
-</details>
+<p align="center">
+  <img
+    src="./profile-assets/dashboard.svg"
+    width="100%"
+    alt="Himanshu's GitHub Statistics"
+  />
+</p>
+
+<!-- Contribution Activity -->
+
+<!-- Contribution Activity -->
+
+<h2 align="center">📈 Contribution Activity</h2>
+
+<p align="center">
+  <img
+    src="./profile-assets/activity.svg"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
+</p>
+
+<!-- Snake Animation -->
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<p align="center">
+  <img
+    src="./profile-assets/snake.svg"
+    width="100%"
+    alt="Animated Contribution Snake"
+  />
+</p>
+
+<!-- 3D Contribution Graph -->
+
+<h2 align="center">🏔️ 3D Contribution Graph</h2>
+
+<p align="center">
+  <img
+    src="./profile-assets/calendar.svg"
+    width="100%"
+    alt="3D Contribution Calendar"
+  />
+</p>
+
 <p align="center">
   <i>Learn. Build. Improve. Repeat.</i>
 </p>
