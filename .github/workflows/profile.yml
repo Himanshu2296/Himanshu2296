@@ -67,6 +67,30 @@ jobs:
                   svg.append(f'<rect x="200" y="{y-11}" width="{width}" height="10" rx="5" fill="{color}"/>')
               label(790,y,f'{share:.1%}')
           save('dashboard.svg')
+          recent=days[-31:]
+          values=[d['contributionCount'] for d in recent]
+          svg=start(278)
+          label(28,35,'DAILY CONTRIBUTIONS   /   31 DAYS',17,'#58e5ff')
+          label(610,35,f'{sum(values)} contributions · {sum(v>0 for v in values)} active days')
+          step=max(1,(max(values)+3)//4)
+          for i in range(5):
+              y=224-i*40
+              label(12,y+5,i*step,14)
+              svg.append(f'<path d="M62 {y}H862" stroke="#2a3e56"/>')
+          points=[]
+          for i,v in enumerate(values):
+              x=62+800*i/30
+              y=224-40*v/step
+              points.append(f'{x:.2f},{y:.2f}')
+              if i%5==0:
+                  label(x-23,255,dt.date.fromisoformat(recent[i]['date']).strftime('%d %b'),14)
+          line=' '.join(points)
+          svg.append(f'<polygon points="62,224 {line} 862,224" fill="#00d9ff" opacity=".12"/><polyline points="{line}" fill="none" stroke="#00d9ff" stroke-width="3" stroke-linejoin="round"/>')
+          for d,p,v in zip(recent,points,values):
+              x,y=p.split(',')
+              day=d['date']
+              svg.append(f'<circle cx="{x}" cy="{y}" r="4" fill="#b59cff"><title>{day} · {v}</title></circle>')
+          save('activity.svg')
           svg=start(362)
           label(28,34,'CONTRIBUTIONS   /   ONE COLUMN PER DAY',16,'#58e5ff')
           label(651,34,'Peak day  ·  '+str(max(counts))+' contributions')
@@ -98,7 +122,7 @@ jobs:
           gh auth setup-git
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add profile-assets/{dashboard,calendar,snake}.svg
+          git add profile-assets/{dashboard,calendar,snake,activity}.svg
           git diff --cached --quiet && exit 0
           git commit -m "Refresh profile visuals"
           git push
