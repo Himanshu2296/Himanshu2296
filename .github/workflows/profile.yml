@@ -1,0 +1,104 @@
+name: Profile visuals
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1 * * *'
+permissions:
+  contents: write
+concurrency: profile-visuals
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Build dashboard and isometric calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p profile-assets
+          python3 - <<'PY'
+          import json, subprocess, datetime as dt
+          from collections import Counter
+          from html import escape
+          from pathlib import Path
+          def api(*args):
+              return json.loads(subprocess.check_output(['gh','api',*args]))
+          query = """query {user(login:"Himanshu2296"){followers{totalCount}
+              contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}"""
+          user=api('graphql','-f','query='+query)['data']['user']
+          repos=api('--paginate','--slurp','users/Himanshu2296/repos?type=owner&per_page=100')
+          repos=[r for page in repos for r in page if not r['fork'] and not r['private']]
+          langs=Counter()
+          for r in repos:
+              langs.update(api('repos/'+r['full_name']+'/languages'))
+          weeks=user['contributionsCollection']['contributionCalendar']['weeks']
+          days=[d for w in weeks for d in w['contributionDays']]
+          counts=[d['contributionCount'] for d in days]
+          today=str(dt.datetime.now(dt.timezone.utc).date())
+          assert len(days)>350 and days[-1]['date']==today
+          run=best=0
+          for n in counts[:-1]:
+              run=run+1 if n else 0
+              best=max(best,run)
+          run+=int(counts[-1]>0)
+          best=max(best,run)
+          out=Path('profile-assets')
+          def start(h):
+              return [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {h}" font-family="Arial,sans-serif"><rect width="900" height="{h}" rx="18" fill="#0d1525"/>']
+          def label(x,y,t,size=16,c='#afc6dd'):
+              svg.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{c}">{escape(str(t))}</text>')
+          def save(name):
+              (out/name).write_text(''.join(svg)+'</svg>')
+          svg=start(310)
+          label(28,34,'HIMANSHU2296   /   PUBLIC ACTIVITY',17,'#58e5ff')
+          label(618,34,days[0]['date']+'  —  '+today+' UTC')
+          for i,(title,n) in enumerate([('Contributions',sum(counts)),('Current streak',f'{run} days'),('Best in period',f'{best} days'),('Original repos',len(repos)),('Followers',user['followers']['totalCount'])]):
+              label(28+174*i,78,title)
+              label(28+174*i,116,n,30,'#ffffff')
+          label(28,161,'LANGUAGES   /   SHARE OF CODE BYTES IN PUBLIC NON-FORK REPOS',14,'#58e5ff')
+          for i,(name,n) in enumerate(langs.most_common(4)):
+              share=n/sum(langs.values())
+              y=194+i*29
+              label(28,y,name[:18])
+              for width,color in [(565,'#21324b'),(565*share,['#4de1fa','#a490ff','#52e3b5','#ffbf74'][i])]:
+                  svg.append(f'<rect x="200" y="{y-11}" width="{width}" height="10" rx="5" fill="{color}"/>')
+              label(790,y,f'{share:.1%}')
+          save('dashboard.svg')
+          svg=start(362)
+          label(28,34,'CONTRIBUTIONS   /   ONE COLUMN PER DAY',16,'#58e5ff')
+          label(651,34,'Peak day  ·  '+str(max(counts))+' contributions')
+          cells=[]
+          for i,w in enumerate(weeks):
+              for d in w['contributionDays']:
+                  j=(dt.date.fromisoformat(d['date']).weekday()+1)%7
+                  cells.append((i+j,i,j,d))
+          for _,i,j,d in sorted(cells):
+              n=d['contributionCount']
+              h=1+round(68*(n/max(1,max(counts)))**0.5)
+              x=115+14*(i-j)
+              y=112+3.7*(i+j)-h
+              top='#273b54' if not n else '#ad99ff' if n==max(counts) else '#4ee5fe'
+              svg.append(f'<g transform="translate({x} {y})"><title>{d["date"]} · {n}</title><path fill="#166589" d="M-13 0L0 3.5v{h}l-13 -3.5Z"/><path fill="#30477e" d="M13 0L0 3.5v{h}l13 -3.5Z"/><path fill="{top}" d="M-13 0L0 -3.5 13 0 0 3.5Z"/></g>')
+          label(27,180,days[0]['date'])
+          label(775,351,today)
+          save('calendar.svg')
+          PY
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Himanshu2296
+          outputs: |
+            profile-assets/snake.svg?color_snake=#00b8d9&color_dots=#23344a,#286489,#4084ca,#806bd6,#b59cff
+      - name: Save changed visuals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add profile-assets/{dashboard,calendar,snake}.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh profile visuals"
+          git push
