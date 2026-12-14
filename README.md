@@ -51,12 +51,124 @@ I like making algorithm decisions visible. What makes a spam filter flag an emai
 
 **TrafficGuard AI** · My college project explores how to track vehicles across video frames with YOLO and ByteTrack, then flag possible traffic violations for review.
 
-## Tools I use
+<!-- TECHNOLOGY STACK -->
 
-![Python, JavaScript, scikit-learn, Git and VS Code](https://skillicons.dev/icons?i=python,js,sklearn,git,vscode&theme=dark)
+<h2 align="center">🛠️ Tools I Use</h2>
 
-**Data and ML** · pandas, NumPy, scikit-learn, Jupyter  
-**Applications** · Tkinter, Streamlit, SQLite, Ollama
+<h3 align="center">💻 Programming Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp&theme=dark" alt="Programming Languages"/>
+</p>
+
+<h3 align="center">📊 Data Science & Analytics</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"/>
+</p>
+
+<h3 align="center">🤖 Machine Learning & Deep Learning</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow&theme=dark" alt="Machine Learning"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
+  <img src="https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge" alt="XGBoost"/>
+  <img src="https://img.shields.io/badge/LightGBM-228B22?style=for-the-badge" alt="LightGBM"/>
+  <img src="https://img.shields.io/badge/MLxtend-0066CC?style=for-the-badge" alt="MLxtend"/>
+</p>
+
+<h3 align="center">🧠 Generative AI & LLMs</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-14532D?style=for-the-badge" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+</p>
+
+<h3 align="center">⚡ AI Agents & Automation</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge" alt="CrewAI"/>
+  <img src="https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge" alt="AutoGen"/>
+</p>
+
+<h3 align="center">👁️ Computer Vision</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="YOLO"/>
+  <img src="https://img.shields.io/badge/Pillow-3776AB?style=for-the-badge" alt="Pillow"/>
+  <img src="https://img.shields.io/badge/ByteTrack-8B5CF6?style=for-the-badge" alt="ByteTrack"/>
+</p>
+
+<h3 align="center">🐍 Python Libraries & Frameworks</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
+  <img src="https://img.shields.io/badge/Pygame-2E8B57?style=for-the-badge&logo=python&logoColor=white" alt="Pygame"/>
+  <img src="https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Tkinter"/>
+  <img src="https://img.shields.io/badge/Requests-20232A?style=for-the-badge&logo=python&logoColor=white" alt="Requests"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+</p>
+
+<h3 align="center">⚙️ Backend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,django&theme=dark" alt="Backend"/>
+</p>
+
+<h3 align="center">🎨 Frontend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" alt="Frontend"/>
+</p>
+
+<h3 align="center">🗄️ Databases</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb&theme=dark" alt="Databases"/>
+</p>
+
+<h3 align="center">🔍 Vector Databases & Retrieval</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge" alt="ChromaDB"/>
+  <img src="https://img.shields.io/badge/Pinecone-121212?style=for-the-badge" alt="Pinecone"/>
+</p>
+
+<h3 align="center">☁️ Cloud & DevOps</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,vercel&theme=dark" alt="Cloud and DevOps"/>
+</p>
+
+<h3 align="center">🔧 Development Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,postman,powershell&theme=dark" alt="Developer Tools"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"/>
+  <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" alt="Anaconda"/>
+</p>
+
+<br>
 
 <!-- GitHub Statistics -->
 
