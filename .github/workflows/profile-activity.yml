@@ -1,0 +1,74 @@
+name: Profile activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 2 * * *'
+permissions:
+  contents: write
+concurrency: profile-activity
+jobs:
+  update:
+    if: github.repository == 'Himanshu2296/Himanshu2296' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Refresh only the activity section
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt
+          import json, subprocess
+          from pathlib import Path
+          path = Path('README.md')
+          raw = path.read_bytes()
+          start, end = b'<!-- ACTIVITY:START -->', b'<!-- ACTIVITY:END -->'
+          if raw.count(start)!=1 or raw.count(end)!=1 or raw.index(start)>raw.index(end):
+              raise SystemExit('Add exactly one ordered pair of ACTIVITY markers in README.md')
+          query = """query {
+            user(login:"Himanshu2296") {
+              contributionsCollection { contributionCalendar { weeks {
+                contributionDays { date contributionCount }
+              } } }
+              pinnedItems(first:6, types:[REPOSITORY]) { nodes {
+                ... on Repository { nameWithOwner isPrivate url stargazerCount }
+              } }
+              repositories(first:20, privacy:PUBLIC, ownerAffiliations:[OWNER],
+                isFork:false, orderBy:{field:PUSHED_AT,direction:DESC}) {
+                nodes { name nameWithOwner url pushedAt isArchived isEmpty }
+              }
+            }
+          }"""
+          def update(user, today):
+              weeks = user['contributionsCollection']['contributionCalendar']['weeks']
+              calendar = {d['date']:d['contributionCount'] for w in weeks for d in w['contributionDays']}
+              week = [(today-dt.timedelta(days=i)).isoformat() for i in range(7,0,-1)]
+              counts = [calendar[d] for d in week]
+              lines = ['## 📈 Last 7 complete days','',
+                       f"**{sum(counts)} contributions** · {sum(n>0 for n in counts)} active days · {week[0]} to {week[-1]} UTC",'',
+                       '| '+' | '.join(dt.date.fromisoformat(d).strftime('%a') for d in week)+' |',
+                       '|'+ ' ---: |'*7, '| '+' | '.join(map(str,counts))+' |']
+              recent = [r for r in user['repositories']['nodes'] if r['pushedAt'] and not r['isArchived'] and not r['isEmpty'] and r['name'].lower()!='himanshu2296']
+              if recent:
+                  lines += ['', '### Recently updated repositories','']
+                  for r in recent[:3]:
+                      lines.append(f"- [{r['name']}]({r['url']}) · Last push {r['pushedAt'][:10]}")
+              pins = [r for r in user['pinnedItems']['nodes'] if r and not r['isPrivate']]
+              if pins:
+                  lines += ['', '### Pinned projects','']
+                  for r in pins:
+                      lines.append(f"- [{r['nameWithOwner']}]({r['url']}) · ⭐ {r['stargazerCount']}")
+              nl = b'\r\n' if b'\r\n' in raw else b'\n'
+              return raw.split(start)[0]+start+nl*2+nl.join(s.encode() for s in lines)+nl*2+end+raw.split(end)[1]
+          response = json.loads(subprocess.check_output(['gh','api','graphql','-f','query='+query]))
+          if response.get('errors'):
+              raise SystemExit('GitHub query failed. README unchanged.')
+          path.write_bytes(update(response['data']['user'],dt.datetime.now(dt.timezone.utc).date()))
+          PY
+          git diff --quiet -- README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Refresh weekly activity and project links"
+          git push
