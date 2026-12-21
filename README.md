@@ -291,7 +291,25 @@ I like making algorithm decisions visible. What makes a spam filter flag an emai
 
 ## 📈 Last 7 complete days
 
-Activity statistics will appear after the first workflow run.
+**2 contributions** · 1 active days · 2026-12-14 to 2026-12-20 UTC
+
+| Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+### Recently updated repositories
+
+- [himanshu-portfolio](https://github.com/Himanshu2296/himanshu-portfolio) · Last push 2026-12-20
+- [Loan-Approval-Predictor](https://github.com/Himanshu2296/Loan-Approval-Predictor) · Last push 2026-12-12
+- [Credit-Card-Fraud-Detector](https://github.com/Himanshu2296/Credit-Card-Fraud-Detector) · Last push 2026-10-19
+
+### Pinned projects
+
+- [Himanshu2296/AI-Pathfinding-Visualizer](https://github.com/Himanshu2296/AI-Pathfinding-Visualizer) · ⭐ 0
+- [Himanshu2296/Credit-Card-Fraud-Detector](https://github.com/Himanshu2296/Credit-Card-Fraud-Detector) · ⭐ 0
+- [Himanshu2296/Cybersecurity-Threat-Detection-Platform](https://github.com/Himanshu2296/Cybersecurity-Threat-Detection-Platform) · ⭐ 0
+- [Himanshu2296/Rule-Based-Medical-Expert-System](https://github.com/Himanshu2296/Rule-Based-Medical-Expert-System) · ⭐ 0
+- [Himanshu2296/Spam-Email-Classifier](https://github.com/Himanshu2296/Spam-Email-Classifier) · ⭐ 0
 
 <!-- ACTIVITY:END -->
 
