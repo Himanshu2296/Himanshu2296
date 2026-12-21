@@ -15,23 +15,31 @@
   />
 </p>
 
-<p align="center"><strong>Machine learning · Search algorithms · Local AI</strong></p>
+<h2 align="center">🌐 Developer Profiles</h2>
+
 <p align="center">
 
 <a href="https://www.linkedin.com/in/himanshujaiswal220905/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://www.kaggle.com/himanshujaiswal078">
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+</a>
+
+<a href="https://builder.aws.com/community/@himanshu2296">
+<img src="https://img.shields.io/badge/AWS_Builder-FF9900?style=for-the-badge&logoColor=white" alt="AWS Builder"/>
+</a>
+
+<a href="https://x.com/himanshu2tech">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
 </a>
 
 <a href="mailto:himanshujaiswal220906@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
-
-<a href="https://github.com/Himanshu2296">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 </p>
-
 I'm a third-year B.Tech student studying Computer Science and Engineering (AI & ML) at Bansal Institute of Engineering & Technology in Lucknow, India.
 
 I like making algorithm decisions visible. What makes a spam filter flag an email? Why does a search algorithm take a longer route when the terrain changes? These are two questions you can explore in my projects.
@@ -170,6 +178,123 @@ I like making algorithm decisions visible. What makes a spam filter flag an emai
 
 <br>
 
+<h2 align="center">🌱 Currently Learning</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,aws,docker,fastapi,kubernetes&theme=dark"/>
+</p>
+
+<table align="center">
+<tr>
+  <th>Domain</th>
+  <th>Learning Focus</th>
+</tr>
+<tr>
+  <td>🧠 Generative AI</td>
+  <td>LLMs, Transformers, RAG and Fine-tuning</td>
+</tr>
+<tr>
+  <td>🤖 Agentic AI</td>
+  <td>LangGraph, Multi-Agent Systems and Tool Calling</td>
+</tr>
+<tr>
+  <td>🔬 Deep Learning</td>
+  <td>Neural Networks, CNNs and PyTorch</td>
+</tr>
+<tr>
+  <td>👁️ Computer Vision</td>
+  <td>YOLO, Object Detection and Object Tracking</td>
+</tr>
+<tr>
+  <td>☁️ Cloud Computing</td>
+  <td>AWS Cloud Architecture and Model Deployment</td>
+</tr>
+<tr>
+  <td>⚙️ MLOps</td>
+  <td>Docker, MLflow, CI/CD and Model Monitoring</td>
+</tr>
+<tr>
+  <td>🏗️ System Design</td>
+  <td>Scalable APIs and AI System Architecture</td>
+</tr>
+<tr>
+  <td>🔍 Vector Search</td>
+  <td>Embeddings, FAISS and Semantic Search</td>
+</tr>
+</table>
+
+## 🔭 What I'm Working On
+
+| Project | Focus | Status |
+|---|---|---|
+| 🤖 JARVIS AI Operating System | Multi-agent AI assistant and workflow automation | 🟡 Planning |
+| 🧠 Local LLM System | Local inference, RAG and multiple model management | 🔵 In Development |
+| 🚦 TrafficGuard AI | AI-powered traffic violation detection | 🟡 Planning |
+| ⚡ AI Business Workflow Agent | Intelligent business process automation | 🔵 In Development |
+| 🌐 Personal Portfolio | Interactive developer portfolio | 🔵 In Development |
+| ☁️ AWS Cloud | Cloud fundamentals and deployment | 📚 Learning |
+| 📊 Kaggle | Data science and machine learning practice | 📚 Learning |
+
+## 💼 Professional Experience
+
+### Machine Learning Intern | LearnDepth
+📅 August 2026 – September 2026
+
+**Domain:** Artificial Intelligence & Machine Learning
+
+## 🎓 Education
+
+| Degree | Institution | Duration |
+|---|---|---|
+| B.Tech – Computer Science & Engineering (AI & ML) | Bansal Institute of Engineering & Technology, Lucknow | 2024–2028 |
+
+- 🎓 Currently pursuing my third year
+- 🧠 Specialization in Artificial Intelligence and Machine Learning
+- 🔬 Exploring Generative AI, Computer Vision and Intelligent Automation
+
+<h2 align="center">🏆 Certifications</h2>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
+
+<img src="https://img.shields.io/badge/IBM-052FAD?style=for-the-badge&logoColor=white" alt="IBM"/>
+
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+
+</p>
+
+<table align="center">
+<tr>
+  <th>Certification</th>
+  <th>Organization</th>
+  <th>Status</th>
+</tr>
+<tr>
+  <td>Google Cloud Certificate</td>
+  <td>Google Cloud</td>
+  <td>✅ Completed</td>
+</tr>
+<tr>
+  <td>Getting Started with Artificial Intelligence</td>
+  <td>IBM</td>
+  <td>✅ Completed</td>
+</tr>
+<tr>
+  <td>Python</td>
+  <td>Kaggle Learn</td>
+  <td>✅ Completed</td>
+</tr>
+</table>
+
+<!-- ACTIVITY:START -->
+
+## 📈 Last 7 complete days
+
+Activity statistics will appear after the first workflow run.
+
+<!-- ACTIVITY:END -->
+
 <!-- GitHub Statistics -->
 
 <h2 align="center">📊 GitHub Statistics</h2>
@@ -218,6 +343,19 @@ I like making algorithm decisions visible. What makes a spam filter flag an emai
     width="100%"
     alt="3D Contribution Calendar"
   />
+</p>
+
+<h2 align="center">💡 Developer Philosophy</h2>
+
+<p align="center">
+  <i>
+    "I build to understand, automate to simplify,
+    and experiment to discover what's possible."
+  </i>
+</p>
+
+<p align="center">
+  <b>Learn • Build • Automate • Improve</b>
 </p>
 
 <p align="center">
