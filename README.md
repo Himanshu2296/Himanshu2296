@@ -363,6 +363,25 @@ I like making algorithm decisions visible. What makes a spam filter flag an emai
   />
 </p>
 
+<!-- WakaTime Coding Statistics -->
+
+<h2 align="center">⏱️ My Coding Activity</h2>
+
+<p align="center">
+  <img
+    src="https://wakatime.com/share/@b0d5958b-6712-4dd1-8e36-23dd5f01b8e7/480911a0-b519-4171-99d4-fdcd282be82c.svg"
+    width="95%"
+    alt="WakaTime Coding Statistics"
+  />
+</p>
+
+<p align="center">
+  <a href="https://wakatime.com">
+    <img src="https://img.shields.io/badge/Powered_by-WakaTime-000000?style=for-the-badge&logo=wakatime&logoColor=white"
+         alt="WakaTime"/>
+  </a>
+</p>
+
 <h2 align="center">💡 Developer Philosophy</h2>
 
 <p align="center">
