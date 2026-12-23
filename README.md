@@ -38,8 +38,16 @@
 <a href="mailto:himanshujaiswal220906@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-
 </p>
+
+<!-- GitHub Profile Metrics -->
+<h2 align="center">📊 Profile Overview</h2>
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Himanshu2296.Himanshu2296&left_color=0D1117&right_color=00D9FF&left_text=Profile%20Views" alt="Profile Views"/>
+  <a href="https://github.com/Himanshu2296?tab=followers"><img src="https://img.shields.io/github/followers/Himanshu2296?style=flat-square&logo=github&label=Followers&color=00D9FF&labelColor=0D1117" alt="Followers"/></a>
+  <a href="https://github.com/Himanshu2296?tab=repositories"><img src="https://img.shields.io/github/stars/Himanshu2296?style=flat-square&logo=github&label=Stars&color=A855F7&labelColor=0D1117" alt="Stars"/></a>
+</div>
+
 I'm a third-year B.Tech student studying Computer Science and Engineering (AI & ML) at Bansal Institute of Engineering & Technology in Lucknow, India.
 
 I like making algorithm decisions visible. What makes a spam filter flag an email? Why does a search algorithm take a longer route when the terrain changes? These are two questions you can explore in my projects.
@@ -58,6 +66,39 @@ I like making algorithm decisions visible. What makes a spam filter flag an emai
 **JARVIS** · I'm building a Python assistant that runs Qwen3 4B locally through Ollama on Windows 11. My next milestone is voice input and spoken responses.
 
 **TrafficGuard AI** · My college project explores how to track vehicles across video frames with YOLO and ByteTrack, then flag possible traffic violations for review.
+
+<!-- Technical Content Section -->
+
+<h2 align="center">📝 Technical Writing & Research</h2>
+
+<p align="center">
+  Sharing knowledge, exploring emerging technologies,
+  and documenting my journey in Artificial Intelligence.
+</p>
+
+<div align="center">
+  <a href="https://builder.aws.com/community/@himanshu2296">
+    <img src="https://img.shields.io/badge/AWS_Builder-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Builder"/>
+  </a>
+  <a href="https://www.kaggle.com/himanshujaiswal078">
+    <img src="https://img.shields.io/badge/Kaggle_Notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+  </a>
+  <a href="https://www.linkedin.com/in/himanshujaiswal220905/">
+    <img src="https://img.shields.io/badge/LinkedIn_Articles-0077B5?style=for-the-badge&logoColor=white" alt="LinkedIn"/>
+  </a>
+</div>
+
+<h3>📚 Topics I Explore</h3>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-0D1117?style=flat-square&color=00D9FF"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-0D1117?style=flat-square&color=A855F7"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-0D1117?style=flat-square&color=2563EB"/>
+  <img src="https://img.shields.io/badge/LLMs-0D1117?style=flat-square&color=00D9FF"/>
+  <img src="https://img.shields.io/badge/RAG-0D1117?style=flat-square&color=A855F7"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-0D1117?style=flat-square&color=2563EB"/>
+  <img src="https://img.shields.io/badge/Cloud_Computing-0D1117?style=flat-square&color=FF9900"/>
+</div>
 
 <!-- TECHNOLOGY STACK -->
 
